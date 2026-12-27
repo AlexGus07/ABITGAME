@@ -1,10 +1,19 @@
 const fs=require('fs'),hash=b=>require('crypto').createHash('sha256').update(b).digest('hex')
 process.chdir(__dirname)
+const checkoutHashes=require('./checkout-sha256.json')
+fs.mkdirSync('game',{recursive:true})
 const sums=[]
 for(const line of fs.readFileSync('base/SHA256SUMS.txt','utf8').trim().split(/\r?\n/)){
  const [sha,name]=line.split('  ')
  let b=fs.readFileSync('base/'+name)
- if(hash(b)!==sha)throw Error(name)
+ if(hash(b)!==sha){
+  // Git may convert LF to CRLF on Windows. Verify against the pinned
+  // repository content after normalizing line endings.
+  const pin=checkoutHashes[name]
+  const normalized=Buffer.from(b.toString('utf8').replace(/\r\n/g,'\n'))
+  if(!pin||pin.original!==sha||hash(normalized)!==pin.lf)throw Error('Checksum mismatch: '+name)
+  b=normalized
+ }
  if(name.startsWith('First-')){
  let h=b.toString()
  const put=(a,v)=>{if(h.split(a).length!==2)throw Error(a);h=h.replace(a,()=>v)}
