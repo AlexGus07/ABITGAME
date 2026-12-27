@@ -1,0 +1,29 @@
+{
+  "issues": [],
+  "connections": 144,
+  "bounds": true,
+  "max": 5,
+  "webgl": true,
+  "keyboard": true,
+  "bank": {
+    "dialog": "objectInfo",
+    "point": [
+      3.1999999999999993,
+      -0.40000000000000036
+    ],
+    "expected": [
+      3.1999999999999993,
+      -0.40000000000000036
+    ]
+  },
+  "restart": {
+    "phase": "pick",
+    "q": 0,
+    "pos": [
+      0.1999999999999993,
+      8.600000000000001
+    ],
+    "stored": null
+  },
+  "errors": []
+}

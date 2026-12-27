@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Первый бизнес · сравнение кадров</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#0b1c30;color:#f6fafc;font:16px/1.5 system-ui,sans-serif;max-width:1230px;padding:24px}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+h1{font-size:clamp(23px,3vw,34px);line-height:1.15;margin:6px 0 16px}
+small{font-size:13px;font-weight:650;color:#86e5d7;letter-spacing:1px}
+p,footer{margin:8px 0;color:#bcd3ec}a{color:#8edafa}select,button{color:#fff;font:inherit;border:1px solid #536e88;background:#193552;border-radius:10px;padding:8px 13px;max-width:100%}button{cursor:pointer}
+#stage{position:relative;margin:14px auto 8px;isolation:isolate;width:fit-content;overflow:hidden;border-radius:12px;background:#102946}
+img{display:block;width:100%;height:auto;max-height:72vh;object-fit:contain}
+#top{position:absolute;inset:0;height:100%;clip-path:inset(0 0 0 var(--at))}
+#rule{position:absolute;left:var(--at);top:0;bottom:0;width:2px;background:#85ffde;box-shadow:0 0 8px #0008}
+input{accent-color:#79ebd0;flex:1;min-width:100px;height:26px;cursor:ew-resize}
+footer{padding-top:16px;border-top:1px solid #38516b;margin-top:18px;font-size:14px}
+@media(max-width:550px){body{padding:14px}.row{gap:6px}button{padding:5px 8px}}
+</style>
+<header><div><small>ПЕРВЫЙ БИЗНЕС　/　5.2</small><h1>Город до и после</h1></div>
+<select id="pick" aria-label="Сцена"></select></header>
+<div id="stage" style="--at:50%"><img id="base" alt="Исходная игра"><img id="top" alt="Доработанная игра"><div id="rule"></div></div>
+<div class="row"><button id="original">Только до</button><input id="pos" type="range" min="0" max="100" value="50" aria-label="Граница сравнения"><button id="edited">Только после</button></div>
+<p>Слева исходный кадр, справа обновлённый. Потяните ползунок или выберите другую сцену. Прохожие и транспорт движутся независимо от камеры.</p>
+<footer><span>Chrome · Three.js r180 · Баланс · GTX 1060 3 ГБ</span><a id="src1">Оригинал PNG</a><a id="src2">Обновлённый PNG</a><a href="report.md">Отчёт</a></footer>
+<script>
+const frames=[['Вход у метро','cafe'],['Западная терраса','west'],['Восточная терраса','east'],['Общий вид','map'],['Кофейня','shop0'],['Дизайн-студия','shop1'],['Мини-гостиница','shop2'],['Вторая точка','branch'],['Банк','bank'],['МФЦ','mfc'],['Студия с улицы','studio'],['Свет на набережной','sun'],['В тени','shade'],['Открытие района','trip-1366'],['Телефон · 320','320'],['Телефон · 390','390']]
+const get=id=>document.getElementById(id)
+for(const [title,key] of frames)get('pick').add(new Option(title,key))
+function move(v){get('pos').value=v;get('stage').style.setProperty('--at',v+'%')}
+function update(){
+ const key=get('pick').value
+ const bench=frames.slice(0,4).some(v=>v[1]===key)
+ get('src1').href=get('base').src='evidence/'+(bench?'before':'original')+'-'+key+'.png'
+ get('src2').href=get('top').src='evidence/'+(bench?'after':'game')+'-'+key+'.png'
+ move(50)
+}
+get('pick').onchange=update
+get('pos').oninput=e=>move(e.target.value)
+get('original').onclick=()=>move(100)
+get('edited').onclick=()=>move(0)
+update()
+</script></html>

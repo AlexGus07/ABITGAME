@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>Медицинский колледж — Новые знания</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/build/three.module.min.js"}}</script>
+</head>
+<body id="top">
+<header>
+<a class="brand" href="#top"><span id="logo"><img src="models/logo.png" alt=""></span>Новые знания</a>
+<nav><a href="#top">Главная</a><a href="#programs">Специальности</a><button data-info="about">О колледже</button></nav>
+<button class="outline" data-info="entry">Абитуриенту <svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5H19V18"/></svg></button>
+</header>
+<main>
+<section class="hero">
+<div class="copy">
+<div class="eyebrow"><svg viewBox="0 0 52 24"><path d="M0 13H13L18 6L23 22L30 2L35 13H52"/></svg>Москва · СПО</div>
+<h1>Медицинский<br>колледж</h1>
+<p>От первого занятия до работы с пациентами. Выберите своё направление в медицине.</p>
+<a class="cta" href="#programs">Смотреть специальности <svg viewBox="0 0 24 24"><path d="M12 3V21M4 13L12 21L20 13"/></svg></a>
+</div>
+<div class="visual">
+<div class="orbit"><i></i><i></i><i></i></div>
+<div id="model"><img src="models/heart.png" alt="Анатомическое сердце"></div>
+<div class="controls">
+<button id="pause" aria-label="Пауза" title="Пауза" disabled><svg viewBox="0 0 24 24"><path d="M8 5V19M16 5V19"/></svg></button>
+<div class="pagination"><button id="prev" aria-label="Предыдущий объект">←</button><span id="count">01 <b>/</b> 04</span><button id="next" aria-label="Следующий объект">→</button></div>
+</div>
+</div>
+</section>
+<section id="programs"><h2>Специальности</h2><div id="cards"></div></section>
+</main>
+<dialog><button class="close" aria-label="Закрыть">×</button><h2></h2><p></p><button class="outline">К специальностям ↓</button></dialog>
+<script type="module" src="cards.js"></script>
+</body></html>
+

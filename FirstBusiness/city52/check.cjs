@@ -1,0 +1,45 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),path=require('path'),{pathToFileURL}=require('url')
+;(async()=>{
+ const b=await chromium.launch({channel:'chrome',args:['--mute-audio']})
+ try{for(const edition of process.argv[2]?['']:['','-Demo','-Neutral'])for(const mobile of [false,true]){
+ const p=await b.newPage({offline:true,viewport:mobile?{width:390,height:844}:{width:1366,height:768},hasTouch:mobile,isMobile:mobile})
+ p.setDefaultTimeout(6500)
+ const errors=[];p.on('pageerror',e=>{errors.push(e.message);console.log(e.message.slice(0,100))})
+ const use=sel=>p.locator(sel).first()[mobile?'tap':'click']()
+ const shot=n=>p.screenshot({path:'city52/'+(mobile?'phone':'desk')+edition+'-'+n+'.png'})
+ await p.goto(pathToFileURL(path.resolve('city52/game/First-Business-5.2-Qwen'+edition+'.html')).href)
+ if(!mobile&&!edition)await shot('intro')
+ if(mobile||edition||process.argv[2])await use('[data-skip]')
+ await p.locator('#welcome01[open]').waitFor({timeout:11000});await p.waitForTimeout(600);await shot('news')
+ await use('#welcome01 button')
+ await use('[data-ui52=saveProfile]');await p.waitForTimeout(1700)
+ await use('[data-ui52=find]');await p.waitForTimeout(1200)
+ const label=p.locator('.loc[data-node=rent_02]').first()
+ const pos=()=>label.boundingBox()
+ const before=await pos()
+ const state=()=>p.evaluate(()=>[street.me.x,street.me.z,routes52.q.length])
+ let xy=mobile?[189,445]:[666,438]
+ if(!mobile){
+ const init=await state()
+ assert.equal(await p.locator('[data-cam=left]').count(),0)
+ const menus=await p.evaluate(()=>[document.querySelector('#district canvas'),document.body].map(n=>n.dispatchEvent(new MouseEvent('contextmenu',{bubbles:true,cancelable:true}))))
+ assert.deepEqual(menus,[false,true])
+ await p.mouse.click(...xy,{button:'right'})
+ await p.mouse.move(650,430);await p.mouse.down({button:'right'});await p.mouse.move(754,465,{steps:10});await p.mouse.up({button:'right'})
+ await p.waitForTimeout(900)
+ const after=await pos()
+ assert.deepEqual(await state(),init)
+ assert.ok(Math.abs(after.x-before.x)>20)
+ xy=[666+after.x-before.x,438+after.y-before.y]
+ }
+ await shot('pan')
+ assert.equal(await p.evaluate(([x,y])=>document.elementFromPoint(x,y).tagName,xy),'CANVAS')
+ if(mobile)await p.touchscreen.tap(...xy);else await p.mouse.click(...xy)
+ await p.locator('#modal[data-view=startPlan]').waitFor()
+ assert.ok(await p.evaluate(()=>s.phase==='place'&&s.spot52.every((v,i)=>v===paths.pos(paths.coords.get('rent_02'))[i])))
+ assert.deepEqual(errors,[])
+ console.log(edition||'Main',mobile?'tap':'mouse',xy,'PASS offline, intro, door, startPlan')
+ await p.close()
+ }}finally{await b.close()}
+})()
+

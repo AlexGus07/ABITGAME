@@ -1,0 +1,44 @@
+{
+  "introSeconds": 2.55,
+  "yaw": 0.44,
+  "pitch": 0.26,
+  "follow": 8,
+  "models": {
+    "heart": {
+      "clip": "HeartPulse",
+      "caption": "Сердце · пульсация",
+      "distance": 1.55,
+      "dx": 0.27,
+      "dy": 0.16,
+      "turn": -0.64,
+      "roll": 0.18
+    },
+    "scope": {
+      "clip": "Membrane",
+      "caption": "Стетоскоп · мембрана",
+      "distance": 1.78,
+      "dx": 0.31,
+      "dy": 0.35,
+      "turn": 0.89,
+      "roll": -0.52
+    },
+    "pressure": {
+      "clip": "Dial",
+      "caption": "Тонометр · шкала",
+      "distance": 1.6,
+      "dx": 0.34,
+      "dy": 0.24,
+      "turn": -0.78,
+      "roll": 0.35
+    },
+    "bottle": {
+      "clip": "Label",
+      "caption": "Флакон · этикетка",
+      "distance": 1.7,
+      "dx": 0.39,
+      "dy": 0.28,
+      "turn": 1.02,
+      "roll": -0.3
+    }
+  }
+}

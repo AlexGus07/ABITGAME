@@ -1,0 +1,25 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),path=require('path'),{pathToFileURL}=require('url')
+;(async()=>{
+ const b=await chromium.launch({channel:'chrome',args:['--mute-audio']})
+ try{for(const mobile of [false,true]){
+ const p=await b.newPage({offline:true,viewport:mobile?{width:390,height:844}:{width:1366,height:768},hasTouch:mobile,isMobile:mobile})
+ const errors=[];p.on('pageerror',e=>errors.push(e.message))
+ const use=sel=>p.locator(sel).first()[mobile?'tap':'click']({timeout:5000})
+ const shot=n=>p.screenshot({path:'cafe52/'+(mobile?'phone':'desk')+'-'+n+'.png'})
+ await p.addInitScript(()=>{localStorage.setItem('firstbiz.opened.v5','yes');localStorage.setItem('artem.audio','false')})
+ await p.goto(pathToFileURL(path.resolve('cafe52/game/First-Business-5.2-Qwen.html')).href)
+ await use('[data-ui52=saveProfile]');await p.waitForTimeout(1850)
+ await use('[data-ui52=endTip]');await use('#goal52 [data-ui52=how]');await use('[data-ui52=teach]')
+ await p.waitForTimeout(1050);await shot('hint')
+ assert.match(await p.locator('#goal52').innerText(),mobile?/Коснитесь/:/Кликните/)
+ const xy=mobile?[189,445]:[666,438]
+ assert.equal(await p.evaluate(([x,y])=>document.elementFromPoint(x,y).tagName,xy),'CANVAS')
+ if(mobile)await p.touchscreen.tap(...xy);else await p.mouse.click(...xy)
+ await p.locator('#modal[data-view=startPlan]').waitFor({timeout:5000})
+ await p.waitForTimeout(450);await shot('door')
+ assert.ok(await p.evaluate(()=>s.phase==='place'&&s.spot52.every((v,i)=>v===paths.pos(paths.coords.get('rent_02'))[i])))
+ assert.deepEqual(errors,[])
+ console.log(mobile?'tap':'mouse',xy,'PASS rent_02, startPlan',await p.evaluate(()=>s.spot52))
+ await p.close()
+ }}finally{await b.close()}
+})()

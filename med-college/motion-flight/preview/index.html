@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Медицина в 3D · Пролёт камеры</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/build/three.module.min.js"}}</script>
+</head>
+<body>
+<main id="track">
+<div id="stage">
+<header>
+<div class="brand"><svg viewBox="0 0 32 32"><path d="M16 2 29 9V23L16 30 3 23V9ZM3 9 16 16 29 9M16 16V30M10 5 23 12"/></svg>Медицина в 3D</div>
+<nav><button data-go="0">Обзор</button><button data-go="1">Специальности</button></nav>
+<div class="tools">
+<button id="pause" aria-label="Пауза" title="Пауза"><svg viewBox="0 0 24 24"><path d="M8 5V19M16 5V19"/></svg></button>
+<button id="replay" title="Повторить заставку" aria-label="Повторить заставку"><svg viewBox="0 0 24 24"><path d="M4 10A8.5 8.5 0 1 1 5 17M4 4V10H10"/></svg><span>Повторить заставку</span></button>
+</div>
+</header>
+<section id="hero">
+<div class="copy">
+<div id="lockup" role="img" aria-label="Знак А"></div>
+<div class="overline"><svg viewBox="0 0 64 28"><path d="M1 15H17L22 7L28 26L35 2L41 18L45 15H63"/></svg>Образование в медицине</div>
+<h1>Медицинский<br>колледж</h1>
+<button class="cta" data-go="1">Смотреть специальности <svg viewBox="0 0 24 24"><path d="M12 3V21M4 13L12 21L20 13"/></svg></button>
+</div>
+<div id="display">
+<div class="rings"><div class="ticks"></div><i></i><i></i><i></i></div>
+<div id="origin"></div>
+<div class="tag"><span></span>Анатомическое сердце</div>
+</div>
+</section>
+<div id="space"></div>
+<div id="targets"></div>
+<footer>
+<button id="scroll"><svg viewBox="0 0 24 24"><path d="M12 3V21M4 13L12 21L20 13"/></svg><span>Прокрутите вниз</span></button>
+<div class="meter">01 <div><i></i></div> 05</div>
+</footer>
+</div>
+<div id="programs"></div></main>
+<script type="module" src="preview.js"></script>
+</body></html>
+
+
+

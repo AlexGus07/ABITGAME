@@ -1,0 +1,7 @@
+heart minimum distance to pivot 3.667
+scope minimum distance to pivot 3.462
+pressure minimum distance to pivot 3.508
+bottle minimum distance to pivot 8.072
+1 1.25 near/far horizontal shift (px) [ '200.89', '41.85' ]
+2 2.25 near/far horizontal shift (px) [ '246.52', '49.55' ]
+3 3.25 near/far horizontal shift (px) [ '245.71', '50.49' ]

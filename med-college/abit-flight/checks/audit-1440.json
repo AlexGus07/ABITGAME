@@ -1,0 +1,628 @@
+{
+  "down": [
+    {
+      "section": "specialties",
+      "tag": "DIV",
+      "name": "info glass",
+      "t": 4696,
+      "top": 556,
+      "y": 450
+    },
+    {
+      "section": "specialties",
+      "tag": "H2",
+      "name": "",
+      "t": 4730,
+      "top": 653,
+      "y": 450
+    },
+    {
+      "section": "specialties",
+      "tag": "P",
+      "name": "",
+      "t": 4830,
+      "top": 738,
+      "y": 450
+    },
+    {
+      "section": "specialties",
+      "tag": "SPAN",
+      "name": "",
+      "t": 5331,
+      "top": 518,
+      "y": 900
+    },
+    {
+      "section": "specialties",
+      "tag": "SPAN",
+      "name": "",
+      "t": 5414,
+      "top": 517,
+      "y": 900
+    },
+    {
+      "section": "specialties",
+      "tag": "A",
+      "name": "btn",
+      "t": 5481,
+      "top": 593,
+      "y": 900
+    },
+    {
+      "section": "scope",
+      "tag": "DIV",
+      "name": "info glass",
+      "t": 7218,
+      "top": 558,
+      "y": 1350
+    },
+    {
+      "section": "scope",
+      "tag": "H2",
+      "name": "",
+      "t": 7268,
+      "top": 653,
+      "y": 1350
+    },
+    {
+      "section": "scope",
+      "tag": "P",
+      "name": "",
+      "t": 7368,
+      "top": 738,
+      "y": 1350
+    },
+    {
+      "section": "scope",
+      "tag": "SPAN",
+      "name": "",
+      "t": 7936,
+      "top": 518,
+      "y": 1800
+    },
+    {
+      "section": "scope",
+      "tag": "SPAN",
+      "name": "",
+      "t": 8019,
+      "top": 517,
+      "y": 1800
+    },
+    {
+      "section": "scope",
+      "tag": "A",
+      "name": "btn",
+      "t": 8086,
+      "top": 593,
+      "y": 1800
+    },
+    {
+      "section": "pressure",
+      "tag": "DIV",
+      "name": "info glass",
+      "t": 9840,
+      "top": 556,
+      "y": 2250
+    },
+    {
+      "section": "pressure",
+      "tag": "H2",
+      "name": "",
+      "t": 9873,
+      "top": 653,
+      "y": 2250
+    },
+    {
+      "section": "pressure",
+      "tag": "P",
+      "name": "",
+      "t": 9973,
+      "top": 738,
+      "y": 2250
+    },
+    {
+      "section": "pressure",
+      "tag": "SPAN",
+      "name": "",
+      "t": 10507,
+      "top": 518,
+      "y": 2700
+    },
+    {
+      "section": "pressure",
+      "tag": "SPAN",
+      "name": "",
+      "t": 10591,
+      "top": 517,
+      "y": 2700
+    },
+    {
+      "section": "pressure",
+      "tag": "A",
+      "name": "btn",
+      "t": 10658,
+      "top": 593,
+      "y": 2700
+    },
+    {
+      "section": "bottle",
+      "tag": "DIV",
+      "name": "info glass",
+      "t": 12411,
+      "top": 556,
+      "y": 3150
+    },
+    {
+      "section": "bottle",
+      "tag": "H2",
+      "name": "",
+      "t": 12445,
+      "top": 653,
+      "y": 3150
+    },
+    {
+      "section": "bottle",
+      "tag": "P",
+      "name": "",
+      "t": 12545,
+      "top": 738,
+      "y": 3150
+    },
+    {
+      "section": "bottle",
+      "tag": "SPAN",
+      "name": "",
+      "t": 13096,
+      "top": 518,
+      "y": 3600
+    },
+    {
+      "section": "bottle",
+      "tag": "SPAN",
+      "name": "",
+      "t": 13179,
+      "top": 517,
+      "y": 3600
+    },
+    {
+      "section": "bottle",
+      "tag": "A",
+      "name": "btn",
+      "t": 13246,
+      "top": 593,
+      "y": 3600
+    },
+    {
+      "section": "about",
+      "tag": "SECTION",
+      "name": "glass reveal split",
+      "t": 15301,
+      "top": 627,
+      "y": 3951
+    },
+    {
+      "section": "about",
+      "tag": "H2",
+      "name": "",
+      "t": 15351,
+      "top": 783,
+      "y": 3951
+    },
+    {
+      "section": "about",
+      "tag": "P",
+      "name": "",
+      "t": 15434,
+      "top": 683,
+      "y": 3951
+    },
+    {
+      "section": "about",
+      "tag": "P",
+      "name": "",
+      "t": 15517,
+      "top": 784,
+      "y": 3951
+    },
+    {
+      "section": "about",
+      "tag": "DIV",
+      "name": "actions",
+      "t": 15617,
+      "top": 872,
+      "y": 3951
+    },
+    {
+      "section": "practice",
+      "tag": "SECTION",
+      "name": "glass reveal",
+      "t": 15768,
+      "top": 726,
+      "y": 4302
+    },
+    {
+      "section": "practice",
+      "tag": "DIV",
+      "name": "segments",
+      "t": 15835,
+      "top": 789,
+      "y": 4302
+    },
+    {
+      "section": "practice",
+      "tag": "FIGURE",
+      "name": "",
+      "t": 15902,
+      "top": 884,
+      "y": 4302
+    },
+    {
+      "section": "practice",
+      "tag": "H2",
+      "name": "",
+      "t": 16302,
+      "top": 568,
+      "y": 4653
+    },
+    {
+      "section": "practice",
+      "tag": "P",
+      "name": "",
+      "t": 16436,
+      "top": 709,
+      "y": 4653
+    },
+    {
+      "section": "practice",
+      "tag": "P",
+      "name": "",
+      "t": 16519,
+      "top": 814,
+      "y": 4653
+    },
+    {
+      "section": "practice",
+      "tag": "A",
+      "name": "source",
+      "t": 16603,
+      "top": 544,
+      "y": 5004
+    },
+    {
+      "section": "",
+      "tag": "SECTION",
+      "name": "glass reveal split",
+      "t": 16653,
+      "top": 761,
+      "y": 5004
+    },
+    {
+      "section": "",
+      "tag": "A",
+      "name": "",
+      "t": 16770,
+      "top": 819,
+      "y": 5004
+    },
+    {
+      "section": "",
+      "tag": "A",
+      "name": "",
+      "t": 16853,
+      "top": 894,
+      "y": 5004
+    },
+    {
+      "section": "cooperation",
+      "tag": "SECTION",
+      "name": "glass reveal split partner",
+      "t": 17071,
+      "top": 841,
+      "y": 5355
+    },
+    {
+      "section": "",
+      "tag": "H2",
+      "name": "",
+      "t": 17104,
+      "top": 571,
+      "y": 5355
+    },
+    {
+      "section": "cooperation",
+      "tag": "P",
+      "name": "",
+      "t": 17188,
+      "top": 899,
+      "y": 5355
+    },
+    {
+      "section": "",
+      "tag": "A",
+      "name": "",
+      "t": 17371,
+      "top": 616,
+      "y": 5355
+    },
+    {
+      "section": "contacts",
+      "tag": "SECTION",
+      "name": "contacts wrap glass reveal",
+      "t": 17471,
+      "top": 896,
+      "y": 5706
+    },
+    {
+      "section": "cooperation",
+      "tag": "H2",
+      "name": "",
+      "t": 17522,
+      "top": 608,
+      "y": 5706
+    },
+    {
+      "section": "cooperation",
+      "tag": "P",
+      "name": "",
+      "t": 17688,
+      "top": 645,
+      "y": 5706
+    },
+    {
+      "section": "cooperation",
+      "tag": "A",
+      "name": "source",
+      "t": 17788,
+      "top": 725,
+      "y": 5706
+    },
+    {
+      "section": "contacts",
+      "tag": "H2",
+      "name": "",
+      "t": 17939,
+      "top": 646,
+      "y": 6057
+    },
+    {
+      "section": "contacts",
+      "tag": "A",
+      "name": "bigphone",
+      "t": 18023,
+      "top": 788,
+      "y": 6057
+    },
+    {
+      "section": "contacts",
+      "tag": "A",
+      "name": "",
+      "t": 18106,
+      "top": 842,
+      "y": 6057
+    },
+    {
+      "section": "contacts",
+      "tag": "DIV",
+      "name": "addresses",
+      "t": 18122,
+      "top": 597,
+      "y": 6057
+    },
+    {
+      "section": "location",
+      "tag": "SECTION",
+      "name": "wrap glass reveal split location",
+      "t": 18491,
+      "top": 690,
+      "y": 6408
+    },
+    {
+      "section": "location",
+      "tag": "H2",
+      "name": "",
+      "t": 18540,
+      "top": 823,
+      "y": 6408
+    },
+    {
+      "section": "location",
+      "tag": "P",
+      "name": "",
+      "t": 18607,
+      "top": 898,
+      "y": 6408
+    },
+    {
+      "section": "location",
+      "tag": "DIV",
+      "name": "map",
+      "t": 18808,
+      "top": 746,
+      "y": 6408
+    },
+    {
+      "section": "location",
+      "tag": "DIV",
+      "name": "lines",
+      "t": 19091,
+      "top": 619,
+      "y": 6759
+    },
+    {
+      "section": "location",
+      "tag": "DIV",
+      "name": "actions",
+      "t": 19175,
+      "top": 703,
+      "y": 6759
+    },
+    {
+      "section": "location",
+      "tag": "A",
+      "name": "source",
+      "t": 19258,
+      "top": 763,
+      "y": 6759
+    }
+  ],
+  "reverse": 58,
+  "travel": [
+    [
+      0.5,
+      -0.29,
+      0.06350000000000006,
+      14.797199207499999
+    ],
+    [
+      1,
+      -1,
+      0.4,
+      8
+    ],
+    [
+      1.5,
+      -3.29,
+      2.0942499999999997,
+      0.1411107075
+    ],
+    [
+      2,
+      -6,
+      3.4,
+      -8
+    ],
+    [
+      2.5,
+      -8.5,
+      1.78675,
+      -16
+    ],
+    [
+      3,
+      -11,
+      0.1,
+      -24
+    ],
+    [
+      3.5,
+      -13.5,
+      0.9560000000000001,
+      -32
+    ],
+    [
+      4,
+      -15.999999999999998,
+      2.3999999999999995,
+      -39.99999999999999
+    ],
+    [
+      4.39,
+      -16.544588687706536,
+      2.6505107963450065,
+      -41.74268380066091
+    ],
+    [
+      4.78,
+      -16.922650682753343,
+      2.8244193140665383,
+      -42.9524821848107
+    ],
+    [
+      5.17,
+      -17.212526317868903,
+      2.957762106219695,
+      -43.88008421718048
+    ],
+    [
+      5.56,
+      -17.44767283497767,
+      3.065929504089728,
+      -44.63255307192854
+    ],
+    [
+      5.95,
+      -17.645510292069652,
+      3.1569347343520406,
+      -45.265632934622886
+    ],
+    [
+      6.34,
+      -17.816272491453496,
+      3.2354853460686086,
+      -45.81207197265119
+    ],
+    [
+      6.73,
+      -17.966485974698724,
+      3.3045835483614123,
+      -46.29275511903591
+    ],
+    [
+      7.12,
+      -18.100569249586723,
+      3.3662618548098933,
+      -46.721821598677515
+    ],
+    [
+      7.51,
+      -18.221653026787855,
+      3.4219603923224136,
+      -47.10928968572114
+    ],
+    [
+      7.661111111111111,
+      -18.265586819081715,
+      3.4421699367775886,
+      -47.24987782106148
+    ],
+    [
+      4,
+      -15.999999999999998,
+      2.3999999999999995,
+      -39.99999999999999
+    ],
+    [
+      3.5,
+      -13.5,
+      0.9560000000000001,
+      -32
+    ],
+    [
+      3,
+      -11,
+      0.1,
+      -24
+    ],
+    [
+      2.5,
+      -8.5,
+      1.78675,
+      -16
+    ],
+    [
+      2,
+      -6,
+      3.4,
+      -8
+    ],
+    [
+      1.5,
+      -3.29,
+      2.0942499999999997,
+      0.1411107075
+    ],
+    [
+      1,
+      -1,
+      0.4,
+      8
+    ],
+    [
+      0,
+      0,
+      0,
+      21.312177
+    ]
+  ],
+  "errors": []
+}
