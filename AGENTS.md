@@ -6,6 +6,13 @@ references; a fresh clone has no selected engine or playable game.
 
 ## Start here
 
+- When the user says "запускай шарманку" (including spelling or punctuation
+  variants), launch the latest working FirstBusiness version on their computer.
+  Run `node FirstBusiness/city52/launch.cjs` from the repository root. It builds
+  the current city52 version, starts or reuses the local server and opens the
+  browser. Handle the commands yourself and report any failure. If the project
+  later moves to a newer version, update the launcher to target that version.
+
 - Read `docs/codex/runtime.md` before using a studio workflow or role. It explains
   how the shared Claude-oriented instructions apply in Codex.
 - Read `.claude/docs/technical-preferences.md` for the project's engine, language,

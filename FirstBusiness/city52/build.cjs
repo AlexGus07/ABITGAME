@@ -50,6 +50,29 @@ for(const line of fs.readFileSync('base/SHA256SUMS.txt','utf8').trim().split(/\r
  put('Перетаскивайте карту для поворота. Кнопка со стрелками перемещает камеру.',"'+(matchMedia('(pointer:coarse)').matches?'Перетаскивайте карту для поворота. Кнопка со стрелками перемещает камеру.':'"+hint+".')+'")
  put("Это пример рядом с вами. Можно выбрать и другое дело.')","Это пример рядом с вами. Можно выбрать и другое дело.')+(tap()?'':'<br>"+hint+".')")
  if(fs.existsSync('art.cjs'))require('./art.cjs')(put)
+ h=require('./high-quality.cjs')(h)
+ h=require('./remove-minimap.cjs')(h)
+ h=require('./merge-profile.cjs')(h)
+ h=require('./profile-level.cjs')(h)
+ h=require('./hud-layout.cjs')(h)
+ const zoomOrder="tools3.innerHTML=cam('minus','Отдалить','Minus')+cam('plus','Приблизить','Plus')+"
+ if(!h.includes(zoomOrder))throw Error('Zoom buttons not found')
+ h=h.replace(zoomOrder,"tools3.innerHTML=cam('plus','Приблизить','Plus')+cam('minus','Отдалить','Minus')+")
+ const buttonStripe='.mapButtons button:nth-child(odd):not(:first-child){box-shadow:-5px 0 0 -4px #dae1ec}'
+ if(!h.includes(buttonStripe))throw Error('Map button stripe rule not found')
+ h=h.replace(buttonStripe,'')
+ const camIcon="icon(ic)+(show?'<span>'+label+'</span>':'')"
+ if(!h.includes(camIcon))throw Error('Map button labels not found')
+ h=h.replace(camIcon,"'<span>'+label+'</span>'+icon(ic)")
+ h=h.replace(/const toolbtn=\(n,txt,svg\)=>[^\r\n]*/, line =>
+  line.replace("+svg+'</button>'", "+'<span>'+txt.split(' · ')[0]+'</span>'+svg+'</button>'"))
+ h=h.replace('</head>',`<style>
+ #map .mapButtons{background:transparent!important;box-shadow:none!important;border:0!important;backdrop-filter:none!important;padding:0;overflow:visible!important;max-height:none!important}
+ #map .mapButtons button{display:grid;place-items:center;position:relative;background:#102441!important;border:1px solid #587798!important;border-radius:12px;color:#eef8ff}
+ #map .mapButtons button svg{display:block;flex-shrink:0}
+ #map .mapButtons button span{display:none!important;position:absolute!important;right:calc(100% + 8px)!important;left:auto!important;top:50%!important;transform:translateY(-50%);padding:8px 12px;background:#102441;border:1px solid #587798;border-radius:11px;color:#eef8ff;font-size:13px;font-weight:700;line-height:1.2;white-space:nowrap;pointer-events:none}
+ #map .mapButtons button:hover span,#map .mapButtons button:focus-visible span{display:block!important}
+ </style></head>`)
  b=Buffer.from(h)
  }
  fs.writeFileSync('game/'+name,b);sums.push(hash(b)+'  '+name)
